@@ -21,6 +21,7 @@ Fun side project.
 + Find the solution for the problem of synchronizing time with local from time to time (setTimeout or setInterval will deteriorate). Maybe will need some API for doing the same for another planets.
 
 ## Beautification
++ README
 + First show the Earth clock with some text, about what will user see next
 + Add descriptions, fun-facts maybe, beautify the appearance of each clock(the image of the clock is the planet or smth like this).
 + ...
