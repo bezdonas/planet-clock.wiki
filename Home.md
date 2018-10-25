@@ -7,9 +7,9 @@ Fun side project.
 ## Initial setup
 + ~~Init with CRA~~
 + Install and configure libs:
-    + Typescript
-    + Prettier
-    + Styled-components
+    + ~~Typescript~~
+    + ~~Prettier~~
+    + ~~Styled-components~~
     + Redux/rx.js ?
     + Configure more strict linter?
     + Git hooks?
