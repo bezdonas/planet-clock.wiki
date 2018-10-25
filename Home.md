@@ -10,6 +10,7 @@ Fun side project.
     + ~~Typescript~~
     + ~~Prettier~~
     + ~~Styled-components~~
+    + ~~Travis~~
     + Redux/rx.js ?
     + Configure more strict linter?
     + Git hooks?
