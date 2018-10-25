@@ -12,6 +12,7 @@ Fun side project.
     + Styled-components
     + Redux/rx.js ?
     + Configure more strict linter?
+    + Git hooks?
     + ...
 
 ## Simple prototype
