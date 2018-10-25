@@ -1,11 +1,10 @@
-# planet-clock
-## Description
+# Description
 The goal is to create wall of clocks for different planets of solar system. As if the abstractions of day, hour, minute and second were the same as at the Earth(day equals rotation of the planet around its own axis).
 Fun side project.
 
-## Roadmap
+# Roadmap
 
-### Initial setup
+## Initial setup
 + ~~Init with CRA~~
 + Install and configure libs:
     + Typescript
@@ -14,12 +13,12 @@ Fun side project.
     + Redux/rx.js ?
     + ...
 
-### Simple prototype
+## Simple prototype
 + Clock component(s) (Maybe start with digital style, then mechanical)
 + Wall of clocks for different planets
 + Find the solution for the problem of synchronizing time with local from time to time (setTimeout or setInterval will deteriorate). Maybe will need some API for doing the same for another planets.
 
-### Beautification
+## Beautification
 + First show the Earth clock with some text, about what will user see next
 + Add descriptions, fun-facts maybe, beautify the appearance of each clock(the image of the clock is the planet or smth like this).
 + ...
