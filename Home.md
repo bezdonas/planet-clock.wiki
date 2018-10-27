@@ -11,15 +11,15 @@ Fun side project.
     + ~~Prettier~~
     + ~~Styled-components~~
     + ~~Travis~~
+    + ~~Configure more strict linter~~
+    + ~~Git hooks~~
     + Redux/rx.js ?
-    + Configure more strict linter?
-    + Git hooks?
     + ...
 
 ## Simple prototype
-+ Clock component(s) (Maybe start with digital style, then mechanical)
++ ~~Clock component~~
 + Wall of clocks for different planets
-+ Find the solution for the problem of synchronizing time with local from time to time (setTimeout or setInterval will deteriorate). Maybe will need some API for doing the same for another planets.
++ Find the solution for the problem of synchronising time with local from time to time (setTimeout or setInterval will deteriorate). Maybe will need some API for doing the same for another planets.
 
 ## Beautification
 + README
