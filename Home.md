@@ -14,7 +14,8 @@ Fun side project.
     + ~~Configure more strict linter~~
     + ~~Git hooks~~
     + Redux/rx.js ?
-    + ...
+    + Dockerize
+    + Demo (Heroku?)
 
 ## Simple prototype
 + ~~Clock component~~
@@ -25,4 +26,3 @@ Fun side project.
 + README
 + First show the Earth clock with some text, about what will user see next
 + Add descriptions, fun-facts maybe, beautify the appearance of each clock(the image of the clock is the planet or smth like this).
-+ Dockerize
