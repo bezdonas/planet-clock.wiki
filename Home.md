@@ -13,9 +13,9 @@ Fun side project.
     + ~~Travis~~
     + ~~Configure more strict linter~~
     + ~~Git hooks~~
+    + ~~Demo (Heroku?)~~
     + Redux/rx.js ?
     + Dockerize
-    + Demo (Heroku?)
 
 ## Simple prototype
 + ~~Clock component~~
